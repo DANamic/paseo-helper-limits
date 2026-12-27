@@ -1,0 +1,6 @@
+{
+  "id": "helper-limits",
+  "name": "Helper limits",
+  "description": "Caps how many live helpers one agent may have and how deep helpers may nest.",
+  "requirements": { "paseo": ">=0.22.4" }
+}
